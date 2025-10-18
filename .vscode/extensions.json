@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "esbenp.prettier-vscode",
+        "voldemortensen.rainbow-tags",
+        "zignd.html-css-class-completion",
+        "kisstkondoros.vscode-gutter-preview",
+        "formulahendry.auto-close-tag",
+        "formulahendry.auto-rename-tag"
+    ]
+}
